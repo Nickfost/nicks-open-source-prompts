@@ -13,5 +13,3 @@ It's not my problem if you break your stuff
 ## T3
 - [T3 Master Thread](/t3%20master.md )
 
-## Admin
-- [Nick's lan setup](https://gist.github.com/Nickfost/37d2e64073b0ae3cdee546193f835470)
