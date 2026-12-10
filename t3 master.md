@@ -9,3 +9,6 @@ You are not to link any PRs or Issues to this thread. if you have, unlink them.
 Note, each thread may request a disposable vm if they need one. You may reuse inactive disposable vms. shutdown the disposable vm if you want it deleted. 
 
 Suggest your path forward, and why. 
+
+
+once I’ve chosen what to do. have the threads report back to you so you can continue to monitor them through their path 
