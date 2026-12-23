@@ -1,3 +1,5 @@
+This prompt is typically to be used in a scheduled routine. 
+
 First check for outdated dependencies or security advisories on the latest origin/main without editing files.
 
 If there are no dependency updates or security advisories to apply, settle this thread immediately without running tests or loading PR skills.
