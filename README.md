@@ -17,4 +17,4 @@ It's not my problem if you break your stuff
 - [T3 Dep Check](/Dep%20Check%20T3.md) 
 
 ## Hermes
-- [Customer Vendor TG Process](/Customer Vendor TG Process.md) 
+- [Customer Vendor TG Process](/Customer%20Vendor%20TG%20Process.md) 
