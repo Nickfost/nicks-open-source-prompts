@@ -13,4 +13,5 @@ It's not my problem if you break your stuff
 ## T3
 - [T3 Master Thread](/t3%20master.md )
 - [T3 Q Thread](/q%20t3) 
+- [T3 Why block](/why%20block%20t3.md) 
 
