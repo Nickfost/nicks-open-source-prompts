@@ -19,7 +19,29 @@ Send this to openclaw per chat/group with attached convo:
 
 Once the related zip is uploaded and telegram reports it's sent to Openclaw delete the chat's zip file(s) from the temp direcory in the downloads folder.
 
-Exporting takes time per chat, so do each step simultaneously. Export, then zip, then delete loose files, then send to OpenClaw, then delete zip files while the next ones are exporting or zipping. 
+Process each chat independently. Use one controller for Telegram so two
+workers never compete for the same window. While Telegram exports one chat,
+compress and verify completed exports in the background.
 
+Freeze the cutoff when the run starts. A chat qualifies if it had activity
+in the preceding 7 days. For each qualifying chat, include every message
+from the preceding 14 days AND enough older messages to reach 100 total.
+If fewer than 100 exist, include the whole available history. Start the
+native export at the earlier of the 14-day boundary and the 100th-newest
+message when known. Do not default to downloading years of attachments.
+
+If an export is slow but progressing, leave it running. If neither Telegram's
+progress counter nor the output byte count changes for 5 minutes, recheck
+both. If still unchanged, you may preserve its partial files, cancel ONLY
+that chat's export, and retry once in a fresh subfolder using the narrowest
+date range that meets the coverage rule. No further approval is needed.
+Never send a partial export as complete. If the retry also stalls, record
+the chat and reason, release the export dialog, and continue with the next
+eligible chat. One failed chat is not a reason to stop the batch.
+
+Keep a checkpoint in the task folder keyed by chat ID and frozen cutoff.
+Record every part's filename, byte count, and Telegram Sent evidence.
+After an interruption, check the bot conversation before retrying a send.
+Send only missing parts; never resend a verified part.
 
 Once all chats complete and everything is uploaded and sent, delete your temp directory leaving no new files vs before you started. 
