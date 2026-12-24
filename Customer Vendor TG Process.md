@@ -19,7 +19,25 @@ Send this to openclaw per chat/group with attached convo:
 
 Once the related zip is uploaded and telegram reports it's sent to Openclaw delete the chat's zip file(s) from the temp direcory in the downloads folder.
 
-Exporting takes time per chat, so do each step simultaneously. Export, then zip, then delete loose files, then send to OpenClaw, then delete zip files while the next ones are exporting or zipping. 
+Process each chat independently. While one chat is exporting, compress,
+verify, upload and clean up previously completed exports. Use only one
+controller for Telegram UI interactions.
+
+If an export stalls, verify that neither Telegram's progress nor the
+output folder size is increasing. You are authorized to cancel and retry
+the affected export using the narrowest date range that satisfies the
+original export criteria, without asking for additional permission.
+
+If the retry fails, record the failure and continue with the remaining
+chats. Retry failed chats after completing the rest of the queue.
+
+Maintain a temporary progress checkpoint. Recover automatically from
+interruptions and Computer Use disconnections. Never resend a verified
+upload or restart a completed export.
+
+Do not stop the entire task because one chat fails. Continue until every
+eligible chat has been processed or all reasonable recovery options
+have been exhausted. Report any remaining failures individually.
 
 
 Once all chats complete and everything is uploaded and sent, delete your temp directory leaving no new files vs before you started. 
