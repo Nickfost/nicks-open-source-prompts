@@ -15,6 +15,7 @@ It's not my problem if you break your stuff
 - [T3 Q Thread](/q%20t3) 
 - [T3 Why block](/why%20block%20t3.md) 
 - [T3 Dep Check](/Dep%20Check%20T3.md) 
+- [Check designs against screen resolution data](t3-screen-resolution.md)
 
 ## Hermes
 - [Customer Vendor TG Process](/Customer%20Vendor%20TG%20Process.md) 
