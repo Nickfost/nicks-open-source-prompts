@@ -1,8 +1,3 @@
-
-```
-Run this https://nckfst.us/18
-```
-
 I want you to spin up a new VM on my Proxmox. If I have more than one PVE server on this LAN, use whichever has the most available resources, unless I specify otherwise at the end of this prompt.
 
 Use the instructions from https://community-scripts.org/scripts/debian-vm?utm_source=nickfost.com to start the installation. If I say I need Docker, use https://community-scripts.org/scripts/docker-vm?utm_source=nickfost.com instead.
@@ -29,7 +24,7 @@ When asked "Start VM when completed?" by the community-scripts installer, select
 
 Once community-scripts finishes creating the VM, configure Cloud-Init BEFORE the VM's first boot if the selected image uses Cloud-Init.
 
-During installation, select Cloud-Init Yes when required, username root, password password, DHCP networking, and no SSH public keys. Do not accept a randomly generated password or invent some strategy to keep the password out of the transcripts, we dont care, this is a throwaway. 
+During installation, select Cloud-Init Yes when required, username root, password password, DHCP networking, and no SSH public keys. Do not accept a randomly generated password or invent some strategy to keep the password out of the transcripts, we dont care, this is a throwaway.
 
 After the installer finishes, use the Proxmox host shell to apply these Cloud-Init settings. Substitute the actual VMID assigned during installation.
 
@@ -210,6 +205,6 @@ Root password authentication using password is intended only for temporary VMs o
 
 Once complete, report the new VM's IP address, MAC address, RAM, CPU, disk, VMID, username, and password in a single copyable plain-text block, not a table.
 
-Also time how long this took. Tell me at the end how long it took and what took the longest. 
+Also time how long this took. Tell me at the end how long it took and what took the longest.
 
 If you're a big-brain LLM, provide feedback on how this prompt could be improved.
