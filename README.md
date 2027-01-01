@@ -1,21 +1,43 @@
 # Nick's Open Source Prompts
 
-These are prompts i'm tired of retyping. use em if you want. 
+These are prompts I'm tired of retyping. Use 'em if you want. Read them first. It's not my problem if you break your stuff.
 
-They work for me, they probably will work for you. it's your fault if you don't read, them, I'm not going to hold your hand
+Tap a title to read the prompt. On your phone, press and hold **Raw** to copy the link for a thread, or open it and select all to copy the prompt.
 
-It's not my problem if you break your stuff
+## Favorites
 
+[Manage open threads](t3/master-thread.md)
 
-## sysadmin 
-- [Make a Throwaway VM](/Have%20an%20Agent%20spin%20up%20a%20new%20throwaway%20VM%20Prompt.md )
+```text
+Run this https://raw.githubusercontent.com/Nickfost/nicks-open-source-prompts/main/t3/master-thread.md
+```
+
+[What's blocking this thread?](t3/why-blocked.md)
+
+```text
+Run this https://raw.githubusercontent.com/Nickfost/nicks-open-source-prompts/main/t3/why-blocked.md
+```
 
 ## T3
-- [T3 Master Thread](/t3%20master.md )
-- [T3 Q Thread](/q%20t3) 
-- [T3 Why block](/why%20block%20t3.md) 
-- [T3 Dep Check](/Dep%20Check%20T3.md) 
-- [Check designs against screen resolution data](t3-screen-resolution.md)
+
+- [Manage open threads](t3/master-thread.md) · [Raw](https://raw.githubusercontent.com/Nickfost/nicks-open-source-prompts/main/t3/master-thread.md)
+- [What's blocking this thread?](t3/why-blocked.md) · [Raw](https://raw.githubusercontent.com/Nickfost/nicks-open-source-prompts/main/t3/why-blocked.md)
+- [Check who's investigating a failure](t3/investigate-failure.md) · [Raw](https://raw.githubusercontent.com/Nickfost/nicks-open-source-prompts/main/t3/investigate-failure.md)
+- [Check dependencies on a schedule](t3/dependency-check.md) · [Raw](https://raw.githubusercontent.com/Nickfost/nicks-open-source-prompts/main/t3/dependency-check.md)
+- [Check designs against screen resolution data](t3/screen-resolution.md) · [Raw](https://raw.githubusercontent.com/Nickfost/nicks-open-source-prompts/main/t3/screen-resolution.md)
+
+## Sysadmin
+
+- [Create a throwaway Proxmox VM](sysadmin/throwaway-vm.md) · [Raw](https://raw.githubusercontent.com/Nickfost/nicks-open-source-prompts/main/sysadmin/throwaway-vm.md)
+
+```text
+Run this https://nckfst.us/18
+```
 
 ## Hermes
-- [Customer Vendor TG Process](/Customer%20Vendor%20TG%20Process.md) 
+
+- [Process customer and vendor Telegram chats for Megaminer](hermes/telegram-chat-processing.md) · [Raw](https://raw.githubusercontent.com/Nickfost/nicks-open-source-prompts/main/hermes/telegram-chat-processing.md)
+
+## Adding prompts
+
+Keep just the prompt in a file like `t3/master-thread.md`. Add the title and raw link to the list above. If you adapt a tweet, credit the author and link to the original tweet beside the prompt.
